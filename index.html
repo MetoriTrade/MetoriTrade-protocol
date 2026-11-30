@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Metori — Where beliefs become strength</title>
+  <meta name="description" content="Metori is a trading desk on Elysium for people who hold a view: pick a side, cap the loss before you enter, keep the rest of the move." />
+  <meta name="theme-color" content="#0b1e35" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/brand/metori-mark-192.png" />
+  <meta property="og:title" content="Metori — Where beliefs become strength" />
+  <meta property="og:description" content="A trading desk on Elysium. Cap the loss first, keep the rest of the move." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://metori.trade" />
+  <meta property="og:image" content="https://metori.trade/brand/metori-og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://metori.trade/brand/metori-og.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <div class="intro" id="intro" role="status" aria-label="Loading"><div class="intro__brand"><img src="/brand/metori-mark-192.png" alt="" width="40" height="40" /><span>metori</span></div><p class="intro__label">Loading</p><p class="intro__count" id="intro-count" aria-hidden="true">000%</p></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <div class="top" id="top-block">
+    <header class="bar">
+      <a class="brand" href="#top" aria-label="Metori — home">
+        <span class="brand__tile"><img src="/brand/metori-mark-192.png" alt="" width="28" height="28" /></span>
+        <span class="brand__word">metori</span>
+      </a>
+      <nav class="bar__nav" aria-label="Primary">
+        <a href="#market">Market</a>
+        <a href="#method">Method</a>
+        <a href="#chain">Chain</a>
+        <a href="#token">Token</a>
+      </nav>
+      <div class="bar__end">
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <div class="social" id="social"></div>
+      </div>
+    </header>
+    <div class="ca" id="ca" aria-live="polite"></div>
+  </div>
+
+  <div class="sheet" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="sheet__panel">
+      <button class="sheet__close" id="menu-close" type="button">Close ×</button>
+      <nav aria-label="Menu">
+        <a href="#market"><small>01</small>Market</a>
+        <a href="#method"><small>02</small>Method</a>
+        <a href="#chain"><small>03</small>Chain</a>
+        <a href="#token"><small>04</small>Token</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="mesh" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero__layers" aria-hidden="true">
+        <div class="layer layer--ring" data-depth="0.35"></div>
+        <div class="layer layer--ring layer--ring2" data-depth="0.55"></div>
+        <img class="layer layer--mark" data-depth="0.9" src="/brand/metori-mark-cream.png" alt="" width="900" height="900" />
+      </div>
+      <div class="hero__body">
+        <div class="pill" id="pill-hero" role="status"><i class="dot"></i><span>Market live</span></div>
+        <p class="hero__sub" data-reveal>Metori: a desk for people who hold a view. Pick a side, cap the damage up front, and keep whatever the move gives you.</p>
+        <h1 class="hero__title" id="hero-title" data-reveal style="--i:1">Where beliefs<br />become strength.</h1>
+      </div>
+      <div class="ticker ticker--hero" id="ticker-hero" aria-label="Live Elysium pools"><ul class="ticker__track"></ul></div>
+    </section>
+
+    <div class="shell">
+      <aside class="rail" aria-label="Sections">
+        <div class="rail__inner">
+          <p class="rail__label">On this page</p>
+          <nav class="rail__nav" id="rail-nav">
+            <a href="#market" data-spy="market"><i></i>Market board</a>
+            <a href="#method" data-spy="method"><i></i>Method</a>
+            <a href="#rules" data-spy="rules"><i></i>Commitments</a>
+            <a href="#chain" data-spy="chain"><i></i>Chain</a>
+            <a href="#token" data-spy="token"><i></i>Token</a>
+          </nav>
+          <div class="pill pill--rail" id="pill-rail" role="status"><i class="dot"></i><span>Market live</span></div>
+        </div>
+      </aside>
+
+      <div class="content">
+        <section class="sec" id="market" aria-labelledby="market-title">
+          <p class="eyebrow" data-reveal>Market board</p>
+          <h2 class="title" id="market-title" data-reveal style="--i:1">What Elysium is trading right now.</h2>
+          <p class="lede" data-reveal style="--i:2">Nine of the busiest pools across the network, ordered by one day of turnover, under Metori in seat one.</p>
+
+          <div class="tiles" id="stat-tiles" data-stagger>
+            <div class="tile spot" data-reveal><p class="tile__k">Pools shown</p><p class="tile__v" id="st-count">—</p></div>
+            <div class="tile spot" data-reveal><p class="tile__k">Volume, board</p><p class="tile__v" id="st-vol">—</p></div>
+            <div class="tile spot" data-reveal><p class="tile__k">Liquidity, board</p><p class="tile__v" id="st-liq">—</p></div>
+            <div class="tile spot" data-reveal><p class="tile__k">Chain id</p><p class="tile__v" id="st-chain">—</p></div>
+          </div>
+
+          <div class="board" id="board">
+            <div class="board__bar">
+              <div class="tabs" role="tablist" aria-label="Sort pools" id="tabs">
+                <button role="tab" type="button" aria-selected="true" data-sort="volume">Volume</button>
+                <button role="tab" type="button" aria-selected="false" data-sort="change">Change</button>
+                <button role="tab" type="button" aria-selected="false" data-sort="liquidity">Liquidity</button>
+                <i class="tabs__ink" aria-hidden="true"></i>
+              </div>
+              <div class="pill" id="pill-board" role="status"><i class="dot"></i><span>Market live</span></div>
+            </div>
+            <div class="board__head" aria-hidden="true">
+              <span>#</span><span>Token</span><span class="r">Price</span><span class="r">24h</span><span class="r">Volume</span><span class="r">Liquidity</span><span></span>
+            </div>
+            <div class="board__rows" id="rows" role="table" aria-label="Elysium pools"></div>
+            <p class="board__note" id="board-note" hidden></p>
+          </div>
+        </section>
+
+        <section class="sec" id="method" aria-labelledby="method-title">
+          <p class="eyebrow" data-reveal>Method</p>
+          <h2 class="title" id="method-title" data-reveal style="--i:1">Hold the view. Cap the cost.</h2>
+          <p class="lede" data-reveal style="--i:2">Most exits are tripped by noise. Metori swaps the tripwire for a cap that you set ahead of order one.</p>
+          <ol class="steps" data-stagger>
+            <li class="step spot" data-reveal><span class="step__n">01</span><h3>Pick your side</h3><p>Long or short, a duration, plus the largest loss you accept. That figure is fixed before anything is placed.</p></li>
+            <li class="step spot" data-reveal><span class="step__n">02</span><h3>Size follows the curve</h3><p>Exposure swells as prices move your way and thins as they turn, tracing a gentle curve instead of an on/off switch.</p></li>
+            <li class="step spot" data-reveal><span class="step__n">03</span><h3>Collect or cut</h3><p>At term end you collect what the curve earned. If drawdown reaches your ceiling sooner, the trade is shut immediately.</p></li>
+          </ol>
+        </section>
+
+        <section class="sec" id="rules" aria-labelledby="rules-title">
+          <p class="eyebrow" data-reveal>Commitments</p>
+          <h2 class="title" id="rules-title" data-reveal style="--i:1">Four promises, written into the system.</h2>
+          <div class="grid4" data-stagger>
+            <article class="card spot" data-reveal><span class="card__g">I</span><h3>Ceiling first</h3><p>Maximum loss is declared up front, locked after entry.</p></article>
+            <article class="card spot" data-reveal><span class="card__g">II</span><h3>Open arithmetic</h3><p>Every sizing step follows maths anyone can check.</p></article>
+            <article class="card spot" data-reveal><span class="card__g">III</span><h3>No parked orders</h3><p>No order rests where others can target it.</p></article>
+            <article class="card spot" data-reveal><span class="card__g">IV</span><h3>On-chain record</h3><p>Outcomes and fees are recorded by the Elysium ledger.</p></article>
+          </div>
+        </section>
+
+        <section class="sec" id="chain" aria-labelledby="chain-title">
+          <p class="eyebrow" data-reveal>Chain</p>
+          <h2 class="title" id="chain-title" data-reveal style="--i:1">Native to Elysium.</h2>
+          <p class="lede" data-reveal style="--i:2">Everything Metori does lands on one network. Connection details, ready to copy.</p>
+          <div class="grid4 grid4--chain" id="chain-grid" data-stagger></div>
+        </section>
+
+        <section class="sec" id="token" aria-labelledby="token-title">
+          <p class="eyebrow" data-reveal>Token</p>
+          <h2 class="title" id="token-title" data-reveal style="--i:1">One address. Verify it yourself.</h2>
+          <div class="gate" id="gate" data-reveal style="--i:2"></div>
+        </section>
+      </div>
+    </div>
+    <section class="close" id="close" aria-labelledby="close-title">
+      <h2 class="close__t" id="close-title" data-reveal>Your view. Your ceiling. Your move.</h2>
+      <a class="close__a" href="#market" data-reveal style="--i:1">Back to the board</a>
+      <div class="ticker" aria-hidden="true"><ul class="ticker__track ticker__track--static" id="close-track"></ul></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__grid">
+      <div><h3>Metori</h3><p>Where beliefs become strength.</p></div>
+      <div><h3>Desk</h3><p><a href="#market">Market board</a><a href="#method">Method</a></p></div>
+      <div><h3>Network</h3><p><span id="foot-chain">—</span><a href="#chain">Connection details</a></p></div>
+      <div><h3>Page</h3><p>metori.trade<a href="#top">Return to start ↑</a></p></div>
+    </div>
+    <div class="ticker ticker--foot" id="ticker-foot" aria-hidden="true"><ul class="ticker__track"></ul></div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
